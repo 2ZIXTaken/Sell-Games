@@ -36,7 +36,7 @@ print("and your game type is", game)
 time.sleep(1)
 print("you need to name your game!")
 name = input("name:")
-print(name, "that is a good name!")
+print(name,"that is a good name!")
 time.sleep(2.2)
 print("there someone!")
 talks = ["i will buy it", "is bad!"]
@@ -86,18 +86,19 @@ t = input("rich: can i buy this shop?")
 
 # if you say yes
 if t == "yes".strip():
-    print("he gived you 100$")
-    money -= 10
-    print("they were FAKE!")
+    print("thank you")
+    money -= 20
+    Fired()
+    print("YOU GOT FIRED AND now you have", money)
     Bad_Reviews()
 
 # if you say no
 if t == "no".strip():
-    print("you said no", name, "will keep growing!")
-    print("scammer: oh man..")
-    Good_Reviews()
+    print("you said no!")
     money += 10
-print("you now have", money, "this is the end")
+    time.sleep(1)
+    print("scammer: oh man..")
+    print(name, "now can always live on!")
 
 if BadReviews >= 3:
     print("boss: you got fired from", name)
@@ -105,7 +106,7 @@ if BadReviews >= 3:
 
 if GoodReviews >= 3:
     print("boss: you now a CO-BOSS for", name)
-    
+
 # rare event
 if random.random() < FunValue:
     print("everyone hates", name, "now!")
