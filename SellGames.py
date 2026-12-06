@@ -99,6 +99,7 @@ if t == "no".strip():
     time.sleep(1)
     print("scammer: oh man..")
     print(name, "now can always live on!")
+    Good_Reviews()
 
 if BadReviews >= 3:
     print("boss: you got fired from", name)
